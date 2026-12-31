@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5d7df">
+  <title>Friends' Video · A Little Universe for You – 2027</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-screen="friends">
+  <div class="scene" aria-hidden="true"></div>
+  <div class="orb orb--one" aria-hidden="true"></div>
+  <div class="orb orb--two" aria-hidden="true"></div>
+  <canvas id="particlesCanvas" class="particles-canvas" aria-hidden="true"></canvas>
+  <header class="topbar">
+    <a class="brand" href="index.html">A Little Universe for You – 2027</a>
+    <div class="counter">SCREEN 08 / 09</div>
+  </header>
+  <main class="shell">
+    <section class="content">
+      <div class="eyebrow">Festive Finale · Chapter 08</div>
+      <h1>Friends' Video</h1>
+      <div class="subtitle">A joyful close to the universe</div>
+      <p class="lead">Lazy-loaded on this screen with autoplay off so your bandwidth and attention stay respected.</p>
+      <div class="video-stage">
+        <video id="friendsVideo" data-src="assets/friends-messages.mp4" controls preload="none" playsinline hidden></video>
+        <div id="friendsPlaceholder" class="video-placeholder">
+          <strong>Friends' video placeholder</strong>
+          <p style="margin:8px 0 14px;">Place your combined friends' video at <code>assets/friends-messages.mp4</code>, or preview a local file below without uploading it.</p>
+          <label class="btn primary" for="videoPicker">Choose local video to preview</label>
+          <input id="videoPicker" type="file" accept="video/*" hidden>
+        </div>
+      </div>
+      <nav class="navbottom" aria-label="Chapter navigation">
+        <a class="btn" href="letter.html">← Final Letter</a>
+        <div class="dots" role="navigation" aria-label="Screen progress">
+          <a href="index.html" aria-label="Screen 1: Opening Envelope"></a>
+          <a href="welcome.html" aria-label="Screen 2: Welcome to 2027"></a>
+          <a href="wishes.html" aria-label="Screen 3: Six Wishes"></a>
+          <a href="months.html" aria-label="Screen 4: Twelve Months"></a>
+          <a href="timeline.html" aria-label="Screen 5: Our Little Timeline"></a>
+          <a href="poem.html" aria-label="Screen 6: Poetry"></a>
+          <a href="letter.html" aria-label="Screen 7: Final Letter"></a>
+          <a href="friends.html" class="is-current" aria-label="Screen 8: Friends' Video"></a>
+          <a href="finale.html" aria-label="Screen 9: Happy New Year"></a>
+        </div>
+        <a class="btn primary" href="finale.html">Happy New Year →</a>
+      </nav>
+    </section>
+  </main>
+  <footer class="footer">A Little Universe for You – 2027 · Warmth, gratitude, and quiet joy</footer>
+  <script src="app.js"></script>
+</body>
+</html>

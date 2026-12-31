@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5d7df">
+  <title>Poetry · A Little Universe for You – 2027</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-screen="poem">
+  <div class="scene" aria-hidden="true"></div>
+  <div class="orb orb--one" aria-hidden="true"></div>
+  <div class="orb orb--two" aria-hidden="true"></div>
+  <canvas id="particlesCanvas" class="particles-canvas" aria-hidden="true"></canvas>
+  <header class="topbar">
+    <a class="brand" href="index.html">A Little Universe for You – 2027</a>
+    <div class="counter">SCREEN 06 / 08</div>
+  </header>
+  <main class="shell">
+    <section class="content">
+      <div class="eyebrow">Spoken Word · Chapter 06</div>
+      <h1>Poetry</h1>
+      <div class="subtitle">Synchronized with your original recording</div>
+      <div class="poem-panel">
+        <div id="poemLines" class="poem-lines" aria-live="polite"></div>
+        <div class="progress-track" aria-hidden="true">
+          <div id="progressFill" class="progress-fill"></div>
+        </div>
+        <audio id="poemAudio" controls preload="metadata">
+          <source src="assets/poetry-voice.m4a" type="audio/mp4">
+          Your browser does not support audio playback.
+        </audio>
+        <div class="poem-controls">
+          <button type="button" class="btn primary" id="poemPlayBtn">Play</button>
+          <button type="button" class="btn" id="poemPauseBtn">Pause</button>
+          <button type="button" class="btn" id="poemReplayBtn">Replay</button>
+          <button type="button" class="btn" id="poemResyncBtn">Re-sync</button>
+        </div>
+        <p id="poemSyncStatus" class="hint" style="margin-top:14px;">Ready to listen · 0.0s / 48.3s</p>
+      </div>
+      <nav class="navbottom" aria-label="Chapter navigation">
+        <a class="btn" href="timeline.html">← Timeline</a>
+        <div class="dots" role="navigation" aria-label="Screen progress"><a href="index.html" aria-label="Screen 1: Opening Envelope"></a><a href="welcome.html" aria-label="Screen 2: Welcome to 2027"></a><a href="wishes.html" aria-label="Screen 3: Six Wishes"></a><a href="months.html" aria-label="Screen 4: Twelve Months"></a><a href="timeline.html" aria-label="Screen 5: Our Little Timeline"></a><a href="poem.html" class="is-current" aria-label="Screen 6: Poetry"></a><a href="letter.html" aria-label="Screen 7: Final Letter"></a><a href="friends.html" aria-label="Screen 8: Friends' Video"></a></div>
+        <a class="btn primary" href="letter.html">Final Letter →</a>
+      </nav>
+    </section>
+  </main>
+  <footer class="footer">A Little Universe for You – 2027 · Warmth, gratitude, and quiet joy</footer>
+  <script src="app.js"></script>
+</body>
+</html>
+```[cite: 7]
+
+Agar `README.md` mein bhi "Audio Synchronization" note nahi chahiye, to wahan se bhi woh section hata dena[cite: 4]. `app.js` aur `assets/poetry-voice.m4a` mein kuch badalne ki zaroorat nahi hai[cite: 2, 7, 14].

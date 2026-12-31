@@ -1,0 +1,3 @@
+Place your combined friends' video here as: friends-messages.mp4
+Full path: assets/friends-messages.mp4
+The Friends' Video screen lazy-loads this file only when opened, with autoplay OFF.

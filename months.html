@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5d7df">
+  <title>Twelve Months · A Little Universe for You – 2027</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-screen="months">
+  <div class="scene" aria-hidden="true"></div>
+  <div class="orb orb--one" aria-hidden="true"></div>
+  <div class="orb orb--two" aria-hidden="true"></div>
+  <canvas id="particlesCanvas" class="particles-canvas" aria-hidden="true"></canvas>
+  <header class="topbar">
+    <a class="brand" href="index.html">A Little Universe for You – 2027</a>
+    <div class="counter">SCREEN 04 / 08</div>
+  </header>
+  <main class="shell">
+    <section class="content">
+      <div class="eyebrow">Seasonal Almanac · Chapter 04</div>
+      <h1>Twelve Months</h1>
+      <div class="subtitle">Twelve distinct climates across 2027</div>
+      <p class="lead">Tap any month to read its quiet seasonal note.</p>
+      <div class="months-grid">
+        <article class="month-card" role="button" tabindex="0" aria-expanded="false" style="--m-bg:#eef3f8;--m-accent:#4d6b82;">
+          <div class="month-top"><span>01</span><span>Frost & Candlelight</span></div>
+          <h3>January</h3>
+          <p class="month-wish">Quiet resets and warm wool.</p>
+          <div class="month-detail">Clear winter skies and unhurried planning.</div>
+        </article>
+        <article class="month-card" role="button" tabindex="0" aria-expanded="false" style="--m-bg:#f9e7ec;--m-accent:#9c5268;">
+          <div class="month-top"><span>02</span><span>Soft Thaw</span></div>
+          <h3>February</h3>
+          <p class="month-wish">Patient warmth returning.</p>
+          <div class="month-detail">Shorter evenings and thoughtful notes.</div>
+        </article>
+        <article class="month-card" role="button" tabindex="0" aria-expanded="false" style="--m-bg:#e7f3ea;--m-accent:#3e7350;">
+          <div class="month-top"><span>03</span><span>First Blossoms</span></div>
+          <h3>March</h3>
+          <p class="month-wish">Color waking on bare branches.</p>
+          <div class="month-detail">Fresh notebooks and gentle beginnings.</div>
+        </article>
+        <article class="month-card" role="button" tabindex="0" aria-expanded="false" style="--m-bg:#e6f2ef;--m-accent:#2f6e67;">
+          <div class="month-top"><span>04</span><span>Spring Rain</span></div>
+          <h3>April</h3>
+          <p class="month-wish">Washed air and new shoots.</p>
+          <div class="month-detail">Growth that happens beneath the surface.</div>
+        </article>
+        <article class="month-card" role="button" tabindex="0" aria-expanded="false" style="--m-bg:#fdf2d6;--m-accent:#9a6c1c;">
+          <div class="month-top"><span>05</span><span>Sunlit Veranda</span></div>
+          <h3>May</h3>
+          <p class="month-wish">Longer light and open windows.</p>
+          <div class="month-detail">Warm breezes and shared tables.</div>
+        </article>
+        <article class="month-card" role="button" tabindex="0" aria-expanded="false" style="--m-bg:#f8e8d4;--m-accent:#985b28;">
+          <div class="month-top"><span>06</span><span>High Solstice</span></div>
+          <h3>June</h3>
+          <p class="month-wish">Bright skies and bold lists.</p>
+          <div class="month-detail">Mid-year clarity and steady pace.</div>
+        </article>
+        <article class="month-card" role="button" tabindex="0" aria-expanded="false" style="--m-bg:#e3ece8;--m-accent:#3d635c;">
+          <div class="month-top"><span>07</span><span>Monsoon Mist</span></div>
+          <h3>July</h3>
+          <p class="month-wish">Petrichor and deep rest.</p>
+          <div class="month-detail">Shelter, rhythm, and cool afternoons.</div>
+        </article>
+        <article class="month-card" role="button" tabindex="0" aria-expanded="false" style="--m-bg:#f6e4ea;--m-accent:#8f4961;">
+          <div class="month-top"><span>08</span><span>Late Bloom</span></div>
+          <h3>August</h3>
+          <p class="month-wish">Familiar warmth reappearing.</p>
+          <div class="month-detail">A second flowering in the garden.</div>
+        </article>
+        <article class="month-card" role="button" tabindex="0" aria-expanded="false" style="--m-bg:#f7ebd5;--m-accent:#966126;">
+          <div class="month-top"><span>09</span><span>Amber Shift</span></div>
+          <h3>September</h3>
+          <p class="month-wish">Golden edges on green leaves.</p>
+          <div class="month-detail">Harvesting what you quietly built.</div>
+        </article>
+        <article class="month-card" role="button" tabindex="0" aria-expanded="false" style="--m-bg:#f5dfd4;--m-accent:#8f4e34;">
+          <div class="month-top"><span>10</span><span>Crisp Horizon</span></div>
+          <h3>October</h3>
+          <p class="month-wish">Clearer air and long walks.</p>
+          <div class="month-detail">Grounded focus and honest talks.</div>
+        </article>
+        <article class="month-card" role="button" tabindex="0" aria-expanded="false" style="--m-bg:#ece3dc;--m-accent:#6d4c3d;">
+          <div class="month-top"><span>11</span><span>Hearth & Gratitude</span></div>
+          <h3>November</h3>
+          <p class="month-wish">Low lamps and thankfulness.</p>
+          <div class="month-detail">Appreciating the people who stayed.</div>
+        </article>
+        <article class="month-card" role="button" tabindex="0" aria-expanded="false" style="--m-bg:#e9e5f2;--m-accent:#594b78;">
+          <div class="month-top"><span>12</span><span>Winter Stars</span></div>
+          <h3>December</h3>
+          <p class="month-wish">Closing the circle gently.</p>
+          <div class="month-detail">Looking back without regret.</div>
+        </article>
+      </div>
+      <nav class="navbottom" aria-label="Chapter navigation">
+        <a class="btn" href="wishes.html">← Six Wishes</a>
+        <div class="dots" role="navigation" aria-label="Screen progress"><a href="index.html" aria-label="Screen 1: Opening Envelope"></a><a href="welcome.html" aria-label="Screen 2: Welcome to 2027"></a><a href="wishes.html" aria-label="Screen 3: Six Wishes"></a><a href="months.html" class="is-current" aria-label="Screen 4: Twelve Months"></a><a href="timeline.html" aria-label="Screen 5: Our Little Timeline"></a><a href="poem.html" aria-label="Screen 6: Poetry"></a><a href="letter.html" aria-label="Screen 7: Final Letter"></a><a href="friends.html" aria-label="Screen 8: Friends' Video"></a></div>
+        <a class="btn primary" href="timeline.html">Our Little Timeline →</a>
+      </nav>
+    </section>
+  </main>
+  <footer class="footer">A Little Universe for You – 2027 · Warmth, gratitude, and quiet joy</footer>
+  <script src="app.js"></script>
+</body>
+</html>
